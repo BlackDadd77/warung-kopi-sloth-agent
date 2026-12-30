@@ -1,3 +1,19 @@
+#!/usr/bin/env python3
+"""
+Main entry untuk Warung Kopi Sloth Agent
+Jalankan pada waktu malam, hasilkan ringkasan untuk pagi hari!
+"""
+from sloth_agent import SlothAgent
+
+def main():
+    agent = SlothAgent()
+    print("🦥 Sloth Agent sedang bangun...")
+    agent.run()
+    print("✅ Ringkasan siap! Selamat pagi! ☀️")
+
+if __name__ == "__main__":
+    main()
+
 # main.py - Warung Kopi Sloth Agent
 # PUSARAN EMAS 2.0 - Slow and Steady - Hacktoberfest Week 3
 # 100% Local Open-Weight - Llama 3.2 3B + Whisper.cpp

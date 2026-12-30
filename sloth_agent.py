@@ -1,6 +1,18 @@
 import os, time
 from datetime import datetime
 
+#!/usr/bin/env python3
+"""
+🦥 WARUNG KOPI SLOTH AGENT
+Biar AI jaga sembang, tuan jaga bendang.
+
+Fungsi:
+- Baca eksport sembang WhatsApp
+- Transkrip nota suara loghat Kedah (Whisper.cpp)
+- Ringkaskan menggunakan Llama 3.2 3B (Ollama)
+- Hasilkan pantun, ringkasan & nasihat Gajah Putih
+"""
+
 # Hacktoberfest Slow & Steady - Warung Kopi Agent
 # Guna Ollama Llama 3.2 local
 
